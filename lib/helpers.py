@@ -7,3 +7,14 @@ def helper_function_1(x):
 def format_output(data):
     """Format output data."""
     return str(data).upper()
+
+
+# Helper functions
+
+def helper_function_5(x):
+    """Helper function for iteration 5."""
+    return x * 5
+
+def format_output(data):
+    """Format output data."""
+    return str(data).upper()
